@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple contact book</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📒 Contact Book</h1>
+            <button id="addContactBtn" class="btn btn-primary">+ Add Contact</button>
+        </header>
+        
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search contacts...">
+            <button id="searchBtn" class="btn btn-primary">Search</button>
+        </div>
+        
+        <!-- Notification Area -->
+        <div id="notificationArea"></div>
+        
+        <!-- Contact Form (Initially Hidden) -->
+        <div id="contactForm" style="display: none;">
+            <h2 id="formTitle">Add New Contact</h2>
+            <form id="contactFormElement">
+                <input type="hidden" id="contactId">
+                
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Contact</button>
+                    <button type="button" id="cancelBtn" class="btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+        
+        <!-- Contact List -->
+        <div id="contactList" class="contact-list">
+            <!-- Contacts will be loaded here dynamically -->
+            <div class="empty-state">
+                <h3>No contacts yet</h3>
+                <p>Add your first contact to get started</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Simple Online Contact Book &copy; 2023</p>
+        </footer>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>
